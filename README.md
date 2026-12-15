@@ -30,6 +30,12 @@ A Windows app that shows what is using your storage, memory and startup, and let
 
 Uninstalling an app and deleting files for good can't be undone.
 
+## Download
+
+[Download WhatsUsingMyPC.exe](https://github.com/DavidPelletierJ/WhatsUsingMyPC/releases/latest/download/WhatsUsingMyPC.exe) for 64-bit Windows. It's one file with nothing to install.
+
+The file isn't signed, so Windows may say it protected your PC from an unknown publisher. To open it anyway, choose **More info**, then **Run anyway**. If you'd rather not, you can build it yourself from the code below.
+
 ## Build and run
 
 You need Windows and the [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0).

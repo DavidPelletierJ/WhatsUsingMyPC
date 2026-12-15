@@ -56,7 +56,9 @@ public static class Deleter
                 if (Same(path, f) || Under(f, path)) return $"{a.Name} is installed in here. Uninstall it instead.";
                 if (Under(path, f)) return $"This is part of {a.Name}. Uninstall it instead.";
             }
-        var self = AppContext.BaseDirectory.TrimEnd('\\');
+        // The download is a single file that can sit anywhere, such as Downloads, so only that file is protected. A normal build has a folder of its own.
+        var folder = AppContext.BaseDirectory.TrimEnd('\\');
+        var self = File.Exists(Path.Combine(folder, typeof(Deleter).Assembly.GetName().Name + ".dll")) ? folder : Environment.ProcessPath ?? folder;
         return Same(path, self) || Under(self, path) || Under(path, self) ? "This app is running from here." : null;
     }
 
