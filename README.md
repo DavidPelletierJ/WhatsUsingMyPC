@@ -11,7 +11,7 @@ A Windows app that shows what is using your storage, memory and startup, and let
 - **Overview:** what is taking up your storage, and what has changed since your first scan.
 - **Activity:** the memory and processor use of each running app, updated every two seconds while the window is open.
 - **Startup:** the apps that open when you sign in.
-- **Unused apps:** apps with no record of being opened in the last 90 days. If Windows has no record for an app, it says so instead of calling it unused.
+- **Unused apps:** apps last opened more than 90 days ago. If there is no record of when an app was opened, it says so instead of calling it unused.
 - **Games, Large files, Recycle Bin, Bloatware and All apps.**
 
 ## What it can do
@@ -26,7 +26,7 @@ A Windows app that shows what is using your storage, memory and startup, and let
 - Windows files always come with a warning. Files and apps that Windows needs can't be removed here.
 - It only says an app is uninstalled once Windows no longer lists it.
 - It never runs as administrator. An uninstaller may ask for permission itself.
-- It has no internet features. Its records stay on your PC, in `%LocalAppData%\WhatsUsingMyPC`, and never include the names of your files.
+- It has no internet features. Its records stay on your PC, in `%LocalAppData%\WhatsUsingMyPC`. They cover apps and totals, not your personal files.
 
 Uninstalling an app and deleting files for good can't be undone.
 
